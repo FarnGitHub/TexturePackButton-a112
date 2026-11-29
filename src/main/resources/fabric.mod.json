@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "texture_pack_button",
+	"version": "${version}",
+	"name": "TexturePackButton",
+	"description": "Add Texture pack button alongside with MCPatcher",
+	"authors": [
+		"farnfarn02",
+    "Paul Rupe (MCPatcher)",
+    "Niterux (MCPatcher Fabric)"
+	],
+  "contributors": [
+    "LlamaLad7 (MCPatcher Fabric)",
+    "WagYourTail (MCPatcher Fabric)"
+  ],
+	"license": "MIT",
+	"icon": "assets/texture_pack_button/icon.png",
+	"environment": "client",
+	"mixins": [
+    "farn-texturepack.mixin.json",
+    "mcpatcherfabric-hdfont.mixins.json",
+    "mcpatcherfabric-hdtextures.mixins.json"
+	],
+  "accessWidener": "texture_pack_button.accessWidener",
+	"depends": {
+    "minecraft": "1.0.0-alpha.1.2.1",
+    "osl-resource-loader": "*",
+    "osl-lifecycle-events": "*"
+	}
+}

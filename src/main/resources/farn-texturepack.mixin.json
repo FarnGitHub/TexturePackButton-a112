@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "farn.texture_pack.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"client": [
+		"TitleScreenMixin",
+    "PauseScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
